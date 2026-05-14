@@ -1,0 +1,187 @@
+{
+  "composed_linear|es-pt": {
+    "bleu": 26.41,
+    "n": 100,
+    "comet22": 87.73
+  },
+  "composed_linear|pt-es": {
+    "bleu": 16.48,
+    "n": 100,
+    "comet22": 80.77
+  },
+  "composed_ties|es-pt": {
+    "bleu": 26.41,
+    "n": 100,
+    "comet22": 87.73
+  },
+  "composed_ties|pt-es": {
+    "bleu": 16.48,
+    "n": 100,
+    "comet22": 80.77
+  },
+  "pivot|es-pt": {
+    "bleu": 29.08,
+    "n": 100,
+    "comet22": 87.91
+  },
+  "pivot|pt-es": {
+    "bleu": 25.55,
+    "n": 100,
+    "comet22": 86.51
+  },
+  "single_src|es-pt": {
+    "bleu": 26.41,
+    "n": 100,
+    "comet22": 87.73
+  },
+  "single_src|pt-es": {
+    "bleu": 16.48,
+    "n": 100,
+    "comet22": 80.77
+  },
+  "single_tgt|es-pt": {
+    "bleu": 26.41,
+    "n": 100,
+    "comet22": 87.73
+  },
+  "single_tgt|pt-es": {
+    "bleu": 16.48,
+    "n": 100,
+    "comet22": 80.77
+  },
+  "pivot|hi-ja": {
+    "bleu": 4.78,
+    "n": 100,
+    "comet22": 89.17
+  },
+  "pivot|ja-hi": {
+    "bleu": 18.79,
+    "n": 100,
+    "comet22": 75.05
+  },
+  "single_src|hi-ja": {
+    "bleu": 0.08,
+    "n": 100,
+    "comet22": 61.11
+  },
+  "single_src|ja-hi": {
+    "bleu": 0.26,
+    "n": 100,
+    "comet22": 49.64
+  },
+  "single_tgt|hi-ja": {
+    "bleu": 0.08,
+    "n": 100,
+    "comet22": 65.59
+  },
+  "single_tgt|ja-hi": {
+    "bleu": 14.39,
+    "n": 100,
+    "comet22": 73.27
+  },
+  "pivot|da-sv": {
+    "bleu": 36.34,
+    "n": 100,
+    "comet22": 90.62
+  },
+  "pivot|de-nl": {
+    "bleu": 25.19,
+    "n": 100,
+    "comet22": 88.28
+  },
+  "pivot|hi-mr": {
+    "bleu": 11.82,
+    "n": 100,
+    "comet22": 73.48
+  },
+  "pivot|ja-ko": {
+    "bleu": 9.63,
+    "n": 100,
+    "comet22": 87.22
+  },
+  "pivot|ko-ja": {
+    "bleu": 4.59,
+    "n": 100,
+    "comet22": 89.91
+  },
+  "pivot|mr-hi": {
+    "bleu": 25.3,
+    "n": 100,
+    "comet22": 78.3
+  },
+  "pivot|nl-de": {
+    "bleu": 24.81,
+    "n": 100,
+    "comet22": 86.77
+  },
+  "pivot|ru-uk": {
+    "bleu": 25.46,
+    "n": 100,
+    "comet22": 92.22
+  },
+  "pivot|sv-da": {
+    "bleu": 36.73,
+    "n": 100,
+    "comet22": 90.78
+  },
+  "pivot|uk-ru": {
+    "bleu": 28.31,
+    "n": 100,
+    "comet22": 91.87
+  },
+  "single_src|da-sv": {
+    "bleu": 8.36,
+    "n": 100,
+    "comet22": 75.9
+  },
+  "single_src|de-nl": {
+    "bleu": 18.93,
+    "n": 100,
+    "comet22": 83.32
+  },
+  "single_src|hi-mr": {
+    "bleu": 4.36,
+    "n": 100,
+    "comet22": 59.58
+  },
+  "single_src|ja-ko": {
+    "bleu": 1.34,
+    "n": 100,
+    "comet22": 69.06
+  },
+  "single_src|ko-ja": {
+    "bleu": 0.08,
+    "n": 100,
+    "comet22": 63.92
+  },
+  "single_src|mr-hi": {
+    "bleu": 2.62,
+    "n": 100,
+    "comet22": 53.18
+  },
+  "single_src|nl-de": {
+    "bleu": 17.71,
+    "n": 100,
+    "comet22": 79.58
+  },
+  "single_src|ru-uk": {
+    "bleu": 14.01,
+    "n": 100,
+    "comet22": 70.41
+  },
+  "single_src|sv-da": {
+    "bleu": 32.1,
+    "n": 100,
+    "comet22": 88.7
+  },
+  "single_src|uk-ru": {
+    "bleu": 1.14,
+    "n": 100,
+    "comet22": 48.36
+  },
+  "base_only|hi-ja": {
+    "bleu": 0.0,
+    "n": 100,
+    "comet22": 35.18
+  }
+}
